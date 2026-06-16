@@ -4,7 +4,7 @@ import { usePathname } from 'next/navigation'
 import clsx from 'clsx'
 
 const nav = [
-  { href: '/', label: 'Dashboard', icon: '◉' },
+  { href: '/dashboard', label: 'Dashboard', icon: '◉' },
   { href: '/find', label: 'Find Leads', icon: '⊕' },
   { href: '/leads', label: 'All Leads', icon: '≡' },
 ]
@@ -19,8 +19,8 @@ export default function Sidebar() {
             L
           </div>
           <div>
-            <div className="text-white font-bold text-base leading-tight">LeadGen Pro</div>
-            <div className="text-gray-500 text-xs">Website Generator</div>
+            <div className="text-white font-bold text-base leading-tight">SiteDrop</div>
+            <div className="text-gray-500 text-xs">AI Lead Platform</div>
           </div>
         </div>
       </div>
